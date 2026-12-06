@@ -1,0 +1,37 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Raw assignment dataset - do not upload
+data/raw/
+data/Real/
+data/CAD/
+data/Masks/
+data/JSON/
+
+# Generated intermediate files and component masks
+outputs/intermediate/
+outputs/components/
+
+# Large image and model files
+*.bmp
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pkl
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
